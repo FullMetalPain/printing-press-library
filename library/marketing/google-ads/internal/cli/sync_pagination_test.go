@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/store"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/store"
 )
 
 // TestNonPaginatedResourcesSuppressesParams guards the F0 sync fix: the

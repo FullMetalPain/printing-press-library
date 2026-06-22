@@ -1,4 +1,4 @@
-module github.com/mvanhorn/printing-press-library/library/marketing/google-ads
+module github.com/FullMetalPain/printing-press-library/library/marketing/google-ads
 
 go 1.26.4
 

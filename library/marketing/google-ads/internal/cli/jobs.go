@@ -16,7 +16,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/client"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/client"
 )
 
 // JobRow is one entry in the local jobs ledger. Rows are appended as NDJSON

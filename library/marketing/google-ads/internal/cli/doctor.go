@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/client"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/config"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/store"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/client"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/config"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/store"
 	"github.com/spf13/cobra"
 )
 

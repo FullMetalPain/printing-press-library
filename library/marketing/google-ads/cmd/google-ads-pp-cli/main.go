@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/cli"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/cli"
 )
 
 func main() {

@@ -14,12 +14,12 @@ import (
 
 	mcplib "github.com/mark3labs/mcp-go/mcp"
 	"github.com/mark3labs/mcp-go/server"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/cli"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/client"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/cliutil"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/config"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/mcp/cobratree"
-	"github.com/mvanhorn/printing-press-library/library/marketing/google-ads/internal/store"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/cli"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/client"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/cliutil"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/config"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/mcp/cobratree"
+	"github.com/FullMetalPain/printing-press-library/library/marketing/google-ads/internal/store"
 )
 
 // RegisterTools registers all API operations as MCP tools.
@@ -107,14 +107,29 @@ func makeAPIHandler(method, pathTemplate string, positionalParams []string) serv
 		case "GET":
 			data, err = c.Get(path, params)
 		case "POST":
-			body, _ := json.Marshal(args)
-			data, _, err = c.Post(path, body)
+			bodyMap := make(map[string]any, len(args))
+			for k, v := range args {
+				if !pathParams[k] {
+					bodyMap[k] = v
+				}
+			}
+			data, _, err = c.Post(path, bodyMap)
 		case "PUT":
-			body, _ := json.Marshal(args)
-			data, _, err = c.Put(path, body)
+			bodyMap := make(map[string]any, len(args))
+			for k, v := range args {
+				if !pathParams[k] {
+					bodyMap[k] = v
+				}
+			}
+			data, _, err = c.Put(path, bodyMap)
 		case "PATCH":
-			body, _ := json.Marshal(args)
-			data, _, err = c.Patch(path, body)
+			bodyMap := make(map[string]any, len(args))
+			for k, v := range args {
+				if !pathParams[k] {
+					bodyMap[k] = v
+				}
+			}
+			data, _, err = c.Patch(path, bodyMap)
 		case "DELETE":
 			data, _, err = c.Delete(path)
 		default:
